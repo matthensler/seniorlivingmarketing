@@ -1,0 +1,1 @@
+window.CALC={o:{a:['num',function({units,occ,rate,conv}){return Math.ceil(Math.max(0,units-occ)/(conv/100))}],b:['num',function({units,occ,rate,conv}){return Math.max(0,units-occ)}],c:['usd',function({units,occ,rate,conv}){return Math.max(0,units-occ)*rate}],d:['pct',function({units,occ,rate,conv}){return occ/units*100}]},share:"{b} open apartments, {a} tours to fill them"};
